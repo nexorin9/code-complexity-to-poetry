@@ -1,0 +1,116 @@
+{
+  "cyclomatic_complexity": {
+    "simple": {
+      "min": 1,
+      "max": 5,
+      "poetry_elements": {
+        "adjectives": ["simple", "clean", "straightforward", "elegant"],
+        "metaphors": ["clear path", "smooth road", "gentle stream"],
+        "numbers": ["1", "2", "3", "4", "5"]
+      }
+    },
+    "complex": {
+      "min": 6,
+      "max": 10,
+      "poetry_elements": {
+        "adjectives": ["complex", "intricate", "layered", "multi-faceted"],
+        "metaphors": ["labyrinth", "weaving patterns", "nested depths"],
+        "numbers": ["6", "7", "8", "9", "10"]
+      }
+    },
+    "very_complex": {
+      "min": 11,
+      "max": 20,
+      "poetry_elements": {
+        "adjectives": ["very complex", "deeply nested", "intricate", "dense"],
+        "metaphors": ["maze", "forest", "web of connections", "architectural wonder"],
+        "numbers": ["11", "12", "13", "14", "15", "16", "17", "18", "19", "20"]
+      }
+    },
+    "extremely_complex": {
+      "min": 21,
+      "max": null,
+      "poetry_elements": {
+        "adjectives": ["extremely complex", "chaotic", "overwhelming", "infinite"],
+        "metaphors": ["universe", "galaxy", "cosmos", "infinite complexity"],
+        "numbers": ["21", "50", "100", "∞"]
+      }
+    }
+  },
+  "lines_of_code": {
+    "short": {
+      "min": 1,
+      "max": 50,
+      "poetry_elements": {
+        "adjectives": ["short", "concise", "brief", "compact"],
+        "metaphors": ["short verse", "brief note", "quick glance"],
+        "numbers": ["few", "10", "20", "30", "40", "50"]
+      }
+    },
+    "medium": {
+      "min": 51,
+      "max": 200,
+      "poetry_elements": {
+        "adjectives": ["medium-length", "moderate", "substantial", "balanced"],
+        "metaphors": ["song", "narrative", "story", "paragraph"],
+        "numbers": ["51", "75", "100", "125", "150", "175", "200"]
+      }
+    },
+    "long": {
+      "min": 201,
+      "max": 500,
+      "poetry_elements": {
+        "adjectives": ["long", "extensive", "detailed", "comprehensive"],
+        "metaphors": ["epic", "tale", "journey", "expedition"],
+        "numbers": ["201", "250", "300", "350", "400", "450", "500"]
+      }
+    },
+    "very_long": {
+      "min": 501,
+      "max": null,
+      "poetry_elements": {
+        "adjectives": ["very long", "extensive", "monumental", "grand"],
+        "metaphors": ["tome", "encyclopedia", "universe", "multiverse"],
+        "numbers": ["500+", "1000", "2000", "∞"]
+      }
+    }
+  },
+  "function_count": {
+    "few": {
+      "min": 1,
+      "max": 3,
+      "poetry_elements": {
+        "adjectives": ["few", "minimal", "simple", "focused"],
+        "metaphors": ["single thread", "one path", "focused beam"],
+        "numbers": ["1", "2", "3"]
+      }
+    },
+    "medium": {
+      "min": 4,
+      "max": 10,
+      "poetry_elements": {
+        "adjectives": ["moderate number", "several", "multiple", "varied"],
+        "metaphors": ["orchestra", "ensemble", "collection of paths"],
+        "numbers": ["4", "5", "6", "7", "8", "9", "10"]
+      }
+    },
+    "many": {
+      "min": 11,
+      "max": 30,
+      "poetry_elements": {
+        "adjectives": ["many", "numerous", "abundant", "plentiful"],
+        "metaphors": ["flood", "stream", "river of functions", "network"],
+        "numbers": ["11", "15", "20", "25", "30"]
+      }
+    },
+    "very_many": {
+      "min": 31,
+      "max": null,
+      "poetry_elements": {
+        "adjectives": ["very many", "extensive", "vast", "immense"],
+        "metaphors": ["ocean", "sea of functions", "galaxy", "constellation"],
+        "numbers": ["30+", "50", "100", "∞"]
+      }
+    }
+  }
+}

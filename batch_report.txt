@@ -1,0 +1,77 @@
+================================================================================
+代码复杂度批量分析报告
+================================================================================
+
+分析时间: 3 个项目
+文件总数: 3
+代码总行数: 377
+函数总数: 13
+类总数: 0
+
+--------------------------------------------------------------------------------
+
+详细分析:
+--------------------------------------------------------------------------------
+
+1. Simple Project
+   圈复杂度: 3
+   代码行数: 29
+   函数数量: 3
+   类数量: 0
+
+2. Complex Project
+   圈复杂度: 13
+   代码行数: 99
+   函数数量: 4
+   类数量: 0
+
+3. Very Complex Project
+   圈复杂度: 52
+   代码行数: 249
+   函数数量: 6
+   类数量: 0
+
+--------------------------------------------------------------------------------
+
+生成的诗歌:
+--------------------------------------------------------------------------------
+
+[诗歌 1]
+
+[综合分析 - Simple Project, Complex Project, Very Complex Project]
+Code Complexity
+
+galaxy overwhelming
+The balanced narrative
+With several orchestra
+100 overwhelming
+
+50 extremely complex
+100 extremely complex
+∞ overwhelming
+∞ extremely complex
+
+100 extremely complex
+100 extremely complex
+100 overwhelming
+50 overwhelming
+
+[诗歌 2]
+
+[综合分析 - Simple Project, Complex Project, Very Complex Project]
+Code Complexity
+
+cosmos overwhelming
+The balanced story
+With varied ensemble
+∞ overwhelming
+
+50 overwhelming
+21 infinite
+100 infinite
+∞ overwhelming
+
+100 infinite
+21 infinite
+100 overwhelming
+21 overwhelming

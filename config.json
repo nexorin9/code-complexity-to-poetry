@@ -1,0 +1,42 @@
+{
+  "poem_style": "tech",
+  "output_format": "text",
+  "visualization": true,
+  "language": "en",
+  "color_output": true,
+  "count": 1,
+  "progress": true,
+  "default_style": "tech",
+  "styles": {
+    "tech": {
+      "adjectives": ["smooth", "focused", "clean", "elegant"],
+      "metaphors": ["beam", "road", "path", "thread"],
+      "theme": "technology"
+    },
+    "romantic": {
+      "adjectives": ["gentle", "passionate", "deep", "emotional"],
+      "metaphors": ["love", "heart", "soul", "dream"],
+      "theme": "romance"
+    },
+    "abstract": {
+      "adjectives": ["mysterious", "philosophical", "profound", "abstract"],
+      "metaphors": ["universe", "void", "existence", "consciousness"],
+      "theme": "philosophy"
+    },
+    "haiku": {
+      "adjectives": ["brief", "simple", "natural", "peaceful"],
+      "metaphors": ["season", "nature", "moment", "change"],
+      "theme": "nature"
+    }
+  },
+  "output_options": {
+    "text": {
+      "format": "text",
+      "filename": "output.txt"
+    },
+    "html": {
+      "format": "html",
+      "filename": "output.html"
+    }
+  }
+}

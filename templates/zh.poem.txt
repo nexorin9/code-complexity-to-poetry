@@ -1,0 +1,107 @@
+"""
+中文诗歌模板
+"""
+
+TEMPLATE = """
+{title}
+
+{line1}
+{line2}
+{line3}
+{line4}
+"""
+
+ADJECTIVES = {
+    "simple": ["简单", "清晰", "简洁", "优雅"],
+    "complex": ["复杂", "精巧", "层次丰富", "多面"],
+    "very_complex": ["非常复杂", "深度嵌套", "精妙", "密集"],
+    "extremely_complex": ["极其复杂", "混乱", "压倒性", "无限"]
+}
+
+METAPHORS = {
+    "simple": ["道路", "河流", "微风"],
+    "complex": ["迷宫", "编织图案", "嵌套深度"],
+    "very_complex": ["迷宫", "森林", "连接网络", "建筑奇迹"],
+    "extremely_complex": ["宇宙", "星系", "宇宙", "无限复杂"]
+}
+
+LOC_ADJECTIVES = {
+    "short": ["简短", "精炼", "简洁", "紧凑"],
+    "medium": ["中等长度", "适中", "充实", "平衡"],
+    "long": ["长", "广泛", "详细", "全面"],
+    "very_long": ["非常长", "广泛", "宏大", "壮丽"]
+}
+
+LOC_METAPHORS = {
+    "short": ["短诗", "简短笔记", "快速浏览"],
+    "medium": ["歌曲", "叙事", "故事", "段落"],
+    "long": ["史诗", "传说", "旅程", "探险"],
+    "very_long": ["巨著", "百科全书", "宇宙", "多元宇宙"]
+}
+
+FUNC_ADJECTIVES = {
+    "few": ["少量", "最少", "简单", "专注"],
+    "medium": ["适度数量", "几个", "多个", "多样"],
+    "many": ["许多", "大量", "丰富", "充足"],
+    "very_many": ["非常多", "广泛", "广阔", "巨大"]
+}
+
+FUNC_METAPHORS = {
+    "few": ["单一线程", "一条路径", "聚焦光束"],
+    "medium": ["管弦乐队", "合奏", "路径集合"],
+    "many": ["洪水", "溪流", "函数之河", "网络"],
+    "very_many": ["海洋", "函数之海", "星系", "星座"]
+}
+
+NUMBERS = {
+    "simple": ["1", "2", "3", "4", "5"],
+    "complex": ["6", "7", "8", "9", "10"],
+    "very_complex": ["11", "12", "13", "14", "15", "16", "17", "18", "19", "20"],
+    "extremely_complex": ["21", "50", "100", "∞"]
+}
+
+def generate_poem(elements, structure):
+    """
+    生成中文诗歌
+
+    Args:
+        elements: 诗歌元素字典
+        structure: 诗歌结构字典
+
+    Returns:
+        list: 诗歌行列表
+    """
+    poem = []
+
+    # 获取元素
+    cc_elements = elements.get('cyclomatic', {})
+    loc_elements = elements.get('lines', {})
+    func_elements = elements.get('functions', {})
+
+    # 生成诗歌行
+    for i in range(structure['lines']):
+        line = ""
+
+        # 第一行：复杂度隐喻
+        if i == 0:
+            metaphors = cc_elements.get('metaphors', ['道路'])
+            line = f"{random.choice(ADJECTIVES.get(cc_elements.get('level', 'simple'), ['简单']))} {random.choice(metaphors)}"
+
+        # 第二行：代码行数隐喻
+        elif i == 1:
+            metaphors = loc_elements.get('metaphors', ['短诗'])
+            line = f"这 {random.choice(LOC_ADJECTIVES.get(loc_elements.get('level', 'short'), ['简短']))} {metaphors[0]}"
+
+        # 第三行：函数数量隐喻
+        elif i == 2:
+            metaphors = func_elements.get('metaphors', ['线程'])
+            line = f"带有 {random.choice(FUNC_ADJECTIVES.get(func_elements.get('level', 'few'), ['少量']))} {metaphors[0]}"
+
+        # 第四行及以后：综合描述
+        else:
+            numbers = cc_elements.get('numbers', ['1'])
+            line = f"{random.choice(numbers)} {random.choice(ADJECTIVES.get(cc_elements.get('level', 'simple'), ['简单']))}元素"
+
+        poem.append(line)
+
+    return poem
